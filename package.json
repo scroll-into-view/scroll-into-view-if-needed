@@ -71,7 +71,7 @@
       "compression": "none"
     }
   ],
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.31.0",
   "publishConfig": {
     "access": "public",
     "provenance": true
